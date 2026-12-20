@@ -1,0 +1,93 @@
+{
+  "network": "stellar-testnet",
+  "generated_at_unix": 1797784035,
+  "agent_wallet": "GABDV6CXHB3DVDQP7C7EQ3EAB7FGCYJMB22I2I5O4DFZTCYGDOCACAT4",
+  "provider": "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH",
+  "policy": {
+    "per_tx_limit_xlm": 5,
+    "daily_limit_xlm": 12,
+    "approval_threshold_xlm": 3,
+    "allowlist": [
+      "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH"
+    ]
+  },
+  "proposals": [
+    {
+      "label": "pay API provider for inference",
+      "destination": "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH",
+      "amount_xlm": 1.5,
+      "approved": true,
+      "reason": "within policy",
+      "needs_human_approval": false,
+      "tx_hash": "5b1a6f0639c7575bff1191169d53af0ffd804cb4bac5bdf549bcd33686bce924",
+      "ledger": 6352076
+    },
+    {
+      "label": "larger top-up (needs human)",
+      "destination": "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH",
+      "amount_xlm": 4.0,
+      "approved": false,
+      "reason": "above approval threshold",
+      "needs_human_approval": true,
+      "tx_hash": null
+    },
+    {
+      "label": "unknown destination",
+      "destination": "GAGKTH7WVCOQY4QCE3YJJ7Q6K5B23SHIDYEQPDU5222ZNAIM647L7ZPC",
+      "amount_xlm": 1.0,
+      "approved": false,
+      "reason": "destination not on allowlist",
+      "needs_human_approval": false,
+      "tx_hash": null
+    },
+    {
+      "label": "over per-tx limit",
+      "destination": "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH",
+      "amount_xlm": 9.0,
+      "approved": false,
+      "reason": "exceeds per-transaction limit 5 XLM",
+      "needs_human_approval": false,
+      "tx_hash": null
+    }
+  ],
+  "audit_chain_valid": true,
+  "audit_log": [
+    {
+      "ts": 1797784031.3914459,
+      "dest": "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH",
+      "amount": 1.5,
+      "approved": true,
+      "reason": "within policy",
+      "prev": "genesis",
+      "hash": "8eeab7514807e5823bfebeee7fe0a749ba3fb2ecdfbf6afb0e726331df2e1ef8"
+    },
+    {
+      "ts": 1797784035.9788346,
+      "dest": "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH",
+      "amount": 4.0,
+      "approved": false,
+      "reason": "above approval threshold",
+      "prev": "8eeab7514807e5823bfebeee7fe0a749ba3fb2ecdfbf6afb0e726331df2e1ef8",
+      "hash": "b78b83ed800459be923e2a9be6b00b2fa3e61ed3a227a203ed530597511203c6"
+    },
+    {
+      "ts": 1797784035.9789348,
+      "dest": "GAGKTH7WVCOQY4QCE3YJJ7Q6K5B23SHIDYEQPDU5222ZNAIM647L7ZPC",
+      "amount": 1.0,
+      "approved": false,
+      "reason": "destination not on allowlist",
+      "prev": "b78b83ed800459be923e2a9be6b00b2fa3e61ed3a227a203ed530597511203c6",
+      "hash": "3f2f86fabe6b6d55a4d5d0ae95447b4925388abc28da135f5b4b096dcbc6193d"
+    },
+    {
+      "ts": 1797784035.9789577,
+      "dest": "GDYALJUJ7I2QCQ7DN653FXLTLZYDJY7H72XF7WA3OQ4MVOVBLGFEMHYH",
+      "amount": 9.0,
+      "approved": false,
+      "reason": "exceeds per-transaction limit 5 XLM",
+      "prev": "3f2f86fabe6b6d55a4d5d0ae95447b4925388abc28da135f5b4b096dcbc6193d",
+      "hash": "5758d56fd16c7637f464b16a439b4273ce7b4deba261e3917e3891ea91e13c90"
+    }
+  ],
+  "agent_balance_after": "9998.4999900"
+}
